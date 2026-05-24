@@ -1,0 +1,679 @@
+{
+  "brand": {
+    "name": "CarePlus",
+    "tagline": "Healthcare on your time",
+    "pwaSubtitle": "Continuous Health Custody"
+  },
+  "tiers": {
+    "free": {
+      "name": "CarePlus Spark",
+      "short": "Spark",
+      "tagline": "Build the habit. Free, forever."
+    },
+    "individual": {
+      "name": "CarePlus Pulse",
+      "short": "Pulse",
+      "tagline": "AI coach for body, mind & plate."
+    },
+    "family": {
+      "name": "CarePlus Constellation",
+      "short": "Constellation",
+      "tagline": "A family of four, one connected health story."
+    }
+  },
+  "common": {
+    "refresh": "Refresh",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "share": "Share",
+    "clear": "Clear filters",
+    "search": "Search",
+    "loading": "Loading…",
+    "noData": "Nothing to see here yet",
+    "noDataHelp": "Once CarePlus has synced your data, it will appear here.",
+    "errorTitle": "Sync interrupted",
+    "errorRetry": "Your data is safe — CarePlus retries from a cached snapshot on the next sync.",
+    "perks": {
+      "live": "Live",
+      "new": "New",
+      "free": "Free",
+      "popular": "Popular",
+      "yourPlan": "Your plan",
+      "mostChosen": "Most chosen"
+    }
+  },
+  "nav": {
+    "primary": {
+      "myHealth": "My Health",
+      "dailySpark": "Daily Spark",
+      "bookVisit": "Book a Visit",
+      "myReports": "My Reports"
+    },
+    "feature": {
+      "journal": "Care Journal",
+      "forge": "Care Forge",
+      "plate": "Care Plate",
+      "familyHub": "Family Hub"
+    },
+    "secondary": {
+      "healthInsights": "Health Insights",
+      "talkToDoctor": "Talk to a Doctor",
+      "emergencyHelp": "Emergency Help",
+      "pricing": "Pricing & Plans",
+      "settings": "Settings & Privacy"
+    },
+    "topnav": {
+      "myHealth": "My Health",
+      "myReports": "My Reports",
+      "bookVisit": "Book a Visit",
+      "pricing": "Pricing",
+      "search": "Search records, vitals, specialists",
+      "alerts": "Alerts",
+      "bookVisitCTA": "Book a Visit",
+      "menuMyHealth": "My health",
+      "menuMyReports": "My reports",
+      "menuBookVisit": "Book a visit",
+      "menuSettings": "Settings & privacy",
+      "menuInstall": "Install CarePlus as an app",
+      "menuInstalled": "Installed on this device",
+      "menuPrivate": "Your data is private",
+      "menuUpgrade": "Upgrade",
+      "menuMember": "CarePlus Member",
+      "menuSignOut": "Sign out"
+    },
+    "sidebar": {
+      "menu": "Menu",
+      "plansFeatures": "Plans & features",
+      "quickAccess": "Quick Access",
+      "privacyEyebrow": "Privacy first",
+      "privacyTitle": "Your reports stay yours, always.",
+      "privacyHelper": "ABDM certified · ISO 27001 secure"
+    }
+  },
+  "install": {
+    "getApp": "Get the app",
+    "iosTitle": "Add CarePlus to your Home Screen",
+    "iosIntro": "On iPhone & iPad, install CarePlus straight from Safari in three quick steps.",
+    "iosStep1Title": "Tap the Share button",
+    "iosStep1Body": "It's the square with an upward arrow at the bottom of Safari.",
+    "iosStep2Title": "Choose \"Add to Home Screen\"",
+    "iosStep2Body": "Scroll down in the share sheet — CarePlus will appear with its app icon ready to drop in.",
+    "iosStep3Title": "Confirm in the top right",
+    "iosStep3Body": "CarePlus installs in seconds and opens like any native app — full-screen, offline-ready.",
+    "iosOk": "Got it",
+    "snackDismissed": "No worries — you can install CarePlus any time from the menu.",
+    "snackAccepted": "Welcome to CarePlus. Launch the app from your home screen.",
+    "snackUnavailable": "Your browser will let you install CarePlus once it has fully loaded. Try again in a moment.",
+    "offlineReady": "CarePlus is ready offline. Your custody dashboard works even without signal.",
+    "updateReady": "A new CarePlus build is ready",
+    "reload": "Reload",
+    "later": "Later"
+  },
+  "landing": {
+    "hero": {
+      "pill": "14 days free · No card needed",
+      "title1": "Your family's health,",
+      "title2": "sorted in one app.",
+      "subtitle": "Lab tests at home, doctor video calls in 5 minutes, medicines delivered, and late-night visits — all from one app, on your schedule.",
+      "bookVisit": "Book a home visit",
+      "whatsapp": "Chat on WhatsApp",
+      "ratingLabel": "Loved by 12,400+ families across India",
+      "cities": "Bengaluru · Mumbai · Delhi NCR · Hyderabad · Pune",
+      "scoreLabel": "Your health score",
+      "scoreBand": "Healthy",
+      "chipHeart": "Heart",
+      "chipHeartValue": "Normal",
+      "chipDoctor": "Doctor",
+      "chipDoctorValue": "Dr. Mehta · 9 min",
+      "chipLab": "Lab arrival",
+      "chipLabValue": "Today, 9:30 PM"
+    },
+    "trust": {
+      "eyebrow": "Trusted partners",
+      "badges": {
+        "abdm": "ABDM Certified",
+        "abdmSub": "Govt. of India",
+        "iso": "ISO 27001",
+        "isoSub": "Data security",
+        "nabl": "NABL Labs",
+        "nablSub": "Accredited partners",
+        "upi": "Pay via UPI",
+        "upiSub": "GPay · PhonePe · Paytm"
+      }
+    },
+    "services": {
+      "eyebrow": "What you can do",
+      "title": "One app for everything health.",
+      "subtitle": "Tap any service to book. We come to your home — no queues, no waiting rooms.",
+      "tiles": {
+        "spark": { "label": "Daily Spark", "helper": "60-sec quiz · streak · free forever" },
+        "journal": { "label": "Care Journal", "helper": "Articles by CarePlus doctors" },
+        "book": { "label": "Book a visit", "helper": "Home / online / clinic — pay-as-you-go" },
+        "doctor": { "label": "Talk to a doctor", "helper": "Verified specialists · video or chat" },
+        "forge": { "label": "Care Forge", "helper": "AI fitness coach · adapts every week" },
+        "plate": { "label": "Care Plate", "helper": "AI diet tracker · 4,000+ Indian foods" },
+        "family": { "label": "Family hub", "helper": "Weekly challenges + parent care" },
+        "myHealth": { "label": "My health", "helper": "Live dashboard, refreshed minutely" }
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "How it works",
+      "title": "Three taps. That's the whole booking.",
+      "subtitle": "We built CarePlus for the everyday rush of an Indian city — no calls, no follow-ups, no confusing prescriptions.",
+      "steps": [
+        {
+          "chip": "Step 1",
+          "title": "Tell us how you feel",
+          "body": "Type your symptom or pick a service — CarePlus understands plain English and Hindi."
+        },
+        {
+          "chip": "Step 2",
+          "title": "Pick a time that suits you",
+          "body": "Mornings before office, lunch breaks, or 9 PM after the kids sleep — all slots are yours."
+        },
+        {
+          "chip": "Step 3",
+          "title": "We come to your door",
+          "body": "Verified doctors and lab partners arrive on time, with full track-on-map and OTP confirmation."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Real Indian families",
+      "title": "You're in good company.",
+      "subtitle": "From new parents in Bengaluru to founders in Hyderabad — here's why people made CarePlus a part of their week."
+    },
+    "membership": {
+      "eyebrow": "Membership",
+      "title": "Free to start. Personal AI when you're ready. The whole family when it matters.",
+      "subtitle": "Try the AI tier free for 14 days. No card needed. Cancel any time — your reports stay yours.",
+      "monthly": "Monthly",
+      "yearly": "Yearly · save 17%",
+      "trialChip": "14-day free trial · No card",
+      "current": "Current plan",
+      "switchTo": "Switch to {{tier}}",
+      "noPaymentNote": "No payment ever, no card needed",
+      "moneyBackNote": "Money back if you don't love it in 14 days",
+      "perks": {
+        "free": [
+          "Daily Spark quiz · streak & badges",
+          "Care Journal — articles by CarePlus doctors",
+          "Pay-as-you-go bookings (home / online / clinic)",
+          "Per-doctor clinic pricing visible upfront",
+          "Health Vault to store your reports",
+          "CarePlus Foresight risk forecast — teaser"
+        ],
+        "individual": [
+          "Everything in Spark, plus…",
+          "🔥 Care Forge — AI fitness coach with weekly plan",
+          "🍱 Care Plate — AI diet tracker with Indian foods",
+          "Unlimited online consults (worth ₹6k+/month)",
+          "Full CarePlus Foresight risk forecast",
+          "AI lab-report translator",
+          "Streak freezes · 38-min priority night visits"
+        ],
+        "family": [
+          "Everything in Pulse, for 4 family members",
+          "👨‍👩‍👧 Family hub with per-member health scores",
+          "🏆 Constellation Quest — weekly family challenge",
+          "Parent-care priority + dedicated care manager",
+          "Family-shared Foresight risk forecast",
+          "Emergency QR card · covers all 4 members",
+          "Vaccination tracking for kids"
+        ]
+      }
+    },
+    "faq": {
+      "eyebrow": "Common questions",
+      "title": "Quick answers to what people ask first.",
+      "footer": "Still have a question?",
+      "footerLink": "WhatsApp us anytime",
+      "footerSuffix": "— we answer in under 2 minutes.",
+      "items": [
+        {
+          "q": "Is CarePlus available in my city?",
+          "a": "Right now CarePlus serves Bengaluru, Mumbai, Delhi NCR, Hyderabad, and Pune — with 38-minute home visits in most pin codes. New cities are rolling out every few months. Type your pin code on the app to check."
+        },
+        {
+          "q": "Can I add my parents and kids to my plan?",
+          "a": "Yes. The Family plan covers up to 4 family members, including parents who live in a different city. Each member gets their own profile, their own records, and you choose what you want to see."
+        },
+        {
+          "q": "Will my health data stay private?",
+          "a": "Always. Your reports are encrypted on your device and our secure storage — no one else, including your doctor, can see them unless you share access. CarePlus is ABDM-certified and ISO 27001 audited."
+        },
+        {
+          "q": "How do I pay? Can I use UPI?",
+          "a": "Yes. We accept UPI (GPay, PhonePe, Paytm, BHIM), all major debit/credit cards, and net banking. You can also pay cash to the lab partner at the time of the visit."
+        },
+        {
+          "q": "What if I'm not happy with the service?",
+          "a": "Cancel any time — no questions asked. If you cancel inside the first 14 days, you pay nothing. After that we refund the unused portion of your plan within 5 working days."
+        },
+        {
+          "q": "Do you offer support in Hindi and other languages?",
+          "a": "Yes. Our care team supports Hindi, English, Kannada, Tamil, Telugu, Marathi, and Bengali — on WhatsApp and phone, 7 AM to 11 PM, every day."
+        }
+      ]
+    },
+    "cta": {
+      "title1": "Ready to put your family's health",
+      "title2": "on autopilot?",
+      "subtitle": "Try CarePlus free for 14 days. No card needed. Book your first home visit in under a minute.",
+      "primary": "Start free — book my first visit",
+      "secondary": "See a sample dashboard",
+      "stats": [
+        { "value": "38 min", "label": "Avg doctor at your door" },
+        { "value": "12,400+", "label": "Indian families on CarePlus" },
+        { "value": "4.9★", "label": "On Play Store & App Store" },
+        { "value": "5 cities", "label": "And growing every month" }
+      ]
+    },
+    "footer": {
+      "blurb": "Doctors, lab tests and medicines — at your home, on your time. Built in India for Indian families.",
+      "contact": "Contact",
+      "email": "concierge@careplus.health",
+      "phone": "+91 80 4960 0099",
+      "copyright": "© {{year}} CarePlus Healthcare Pvt. Ltd.",
+      "privacy": "Privacy",
+      "abdm": "ABDM Compliance",
+      "terms": "Terms",
+      "cols": [
+        {
+          "title": "Spark · Free",
+          "links": [
+            { "label": "Daily Spark quiz", "to": "/spark" },
+            { "label": "Care Journal", "to": "/journal" },
+            { "label": "Book a visit", "to": "/book" },
+            { "label": "Talk to a doctor", "to": "/talk-to-doctor" },
+            { "label": "Emergency help", "to": "/emergency" }
+          ]
+        },
+        {
+          "title": "Pulse · AI",
+          "links": [
+            { "label": "Care Forge — fitness", "to": "/forge" },
+            { "label": "Care Plate — diet", "to": "/plate" },
+            { "label": "Health insights", "to": "/insights" },
+            { "label": "My health dashboard", "to": "/health" },
+            { "label": "My reports", "to": "/reports" }
+          ]
+        },
+        {
+          "title": "Constellation · Family",
+          "links": [
+            { "label": "Family hub", "to": "/family" },
+            { "label": "Pricing", "to": "/pricing" },
+            { "label": "Settings & privacy", "to": "/settings" },
+            { "label": "WhatsApp support", "href": "https://wa.me/919876543210" },
+            { "label": "Refund policy", "href": "#" }
+          ]
+        }
+      ]
+    }
+  },
+  "pages": {
+    "dashboard": {
+      "eyebrow": "My health",
+      "title": "Hi{{name}} 👋",
+      "chip": "Live",
+      "description": "Here's how your health is doing this week — updated every minute, in plain English.",
+      "actionRefresh": "Refresh"
+    },
+    "vault": {
+      "eyebrow": "My reports",
+      "title": "All your reports, in one place",
+      "chip": "ABDM ready",
+      "description": "Every lab and prescription, stored safely and shown as easy-to-read trends — not confusing numbers."
+    },
+    "book": {
+      "eyebrow": "Book a visit",
+      "title": "One booking. Three ways to meet a doctor.",
+      "description": "Pick how you'd like to meet — at home, online, or at a clinic — and the rest is two taps.",
+      "step1": "Choose how you want to meet",
+      "step2Clinic": "Pick a clinic near you",
+      "step2ClinicSub": "Sorted by distance from your saved address",
+      "step3": "What do you need?",
+      "step3Sub": "Pick one service — you can add more after booking",
+      "step4": "Pick a date & time",
+      "hints": {
+        "home": "A verified doctor or lab partner comes to your door — 9 AM to 11 PM, every day.",
+        "online": "Pick a 30-minute window between 7 AM and 11 PM. Video room opens 5 min before.",
+        "clinic": "Reserve a clinic slot in advance and walk in without waiting."
+      },
+      "visitLabel": {
+        "home": "Home visit",
+        "online": "Online consult",
+        "clinic": "Clinic visit"
+      },
+      "summary": {
+        "your": "Your booking",
+        "pickService": "Pick a service to begin",
+        "when": "When",
+        "where": "Where",
+        "how": "How",
+        "clinic": "Clinic",
+        "fee": "Fee",
+        "pickDateSlot": "Pick a date & slot",
+        "videoCallNote": "Video call · link sent to you",
+        "concierge": "concierge at home",
+        "included": "Included in {{tier}}",
+        "freeHomePickup": "Free home pickup",
+        "testsBilledSeparately": "Lab tests billed separately",
+        "paygSub": "pay-as-you-go · pay after the visit via UPI",
+        "saveTitle": "Save ₹{{amount}} with Pulse",
+        "saveBody": "Unlimited consults + AI fitness + AI diet for just ₹999/month.",
+        "seePulseLink": "See Pulse →",
+        "confirm": "Confirm {{label}}",
+        "confirming": "Confirming…",
+        "cancel": {
+          "home": "Cancellation up to 90 minutes before — no charge. Specialist arrival is geo-verified.",
+          "online": "A private video room link is sent the moment you confirm — works on any phone.",
+          "clinic": "Walk in and skip the queue. Reschedule any time up to 2 hours before your slot."
+        },
+        "confirmedTemplate": "Booking {{id}} confirmed · {{name}} {{where}} at {{time}}.",
+        "whereTemplate": {
+          "online": "on the video link we just sent you",
+          "clinic": "at {{clinic}}",
+          "home": "at your home"
+        }
+      }
+    },
+    "insights": {
+      "eyebrow": "Health insights",
+      "title": "What's working for you this week",
+      "chip": "Updated daily",
+      "description": "Plain-English tips based on your actual data — no charts to decode.",
+      "seeDashboard": "See live dashboard",
+      "achievements": "Recent achievements",
+      "insightsHeader": "Insights for you",
+      "weeklyGoalsEyebrow": "Weekly goals",
+      "weeklyGoalsTitle": "Tiny wins, every week",
+      "weeklyGoalsChip": "Resets every Monday",
+      "weekSummaryEyebrow": "This week",
+      "trendingTemplate": "You're trending {{band}}",
+      "trendingDelta": "+{{delta}} score this week"
+    },
+    "doctor": {
+      "eyebrow": "Talk to a doctor",
+      "title": "A verified doctor, in under 5 minutes",
+      "chip": "24×7",
+      "description": "Pick a specialty, find a doctor who speaks your language, and connect — by video or chat.",
+      "search": "Search by doctor, specialty, language…",
+      "all": "All",
+      "videoCall": "Video call",
+      "chat": "Chat",
+      "consultFee": "Consult fee",
+      "availableIn": "Available in {{min}} min",
+      "bookSlot": "Book a slot",
+      "emptyTitle": "No doctors match that filter",
+      "emptyHelp": "Try a different specialty or clear the search to see all available doctors."
+    },
+    "emergency": {
+      "eyebrow": "Emergency help",
+      "title": "Help is one tap away — any hour",
+      "chip": "24×7",
+      "description": "If something feels off, don't hesitate. Tap SOS and CarePlus takes over.",
+      "sosEyebrow": "Emergency · 24×7",
+      "sosTitle": "Tap once. We do the rest.",
+      "sosBody": "CarePlus will dispatch an ambulance, alert your family, and route you to the nearest available hospital with a bed.",
+      "callAmbulance": "Call ambulance · {{number}}",
+      "talkSOS": "Talk to CarePlus SOS",
+      "nearestHospitals": "Nearest hospitals",
+      "liveAvailability": "Live availability",
+      "contactsTitle": "Emergency contacts",
+      "addContact": "+ Add a contact",
+      "firstAidTitle": "Quick first-aid",
+      "call": "Call",
+      "dispatch": "Dispatch"
+    },
+    "settings": {
+      "eyebrow": "Settings",
+      "title": "Your account & privacy",
+      "chip": "ABDM ready",
+      "description": "Manage how CarePlus reaches you, who can see your data, and what your plan covers.",
+      "profile": { "eyebrow": "Profile", "title": "Personal details", "save": "Save changes" },
+      "membership": { "eyebrow": "Membership", "title": "{{plan}} plan", "renews": "Renews {{date}}", "members": "{{count}} members", "body": "Your plan covers 4 members and includes unlimited consults, free home checkups, and priority Night-Shift visits.", "change": "Change plan", "invoices": "View invoices" },
+      "notifications": {
+        "eyebrow": "Notifications",
+        "title": "How we reach you",
+        "rows": [
+          { "label": "Booking reminders", "helper": "SMS + push reminders the day before your visit" },
+          { "label": "Weekly health digest", "helper": "Insights & achievements every Monday morning" },
+          { "label": "Family alerts", "helper": "Notify me when a family member's score drops" },
+          { "label": "Offers & marketing", "helper": "Occasional emails about new services" }
+        ]
+      },
+      "privacy": {
+        "eyebrow": "Privacy",
+        "title": "Who sees your data",
+        "rows": [
+          { "label": "Share my records with family", "helper": "Family plan members see vitals — not raw lab numbers" },
+          { "label": "Use my data for anonymised research", "helper": "Helps us improve the model. Always anonymous." },
+          { "label": "Two-factor authentication", "helper": "OTP every time you sign in from a new device" }
+        ],
+        "signOut": "Sign out everywhere"
+      },
+      "language": {
+        "eyebrow": "Language",
+        "title": "App language",
+        "helper": "Choose the language CarePlus uses across the app. We support English and Hindi today; more are coming.",
+        "labels": {
+          "en": "English",
+          "hi": "हिन्दी (Hindi)"
+        }
+      },
+      "fields": {
+        "phone": "Mobile number",
+        "email": "Email",
+        "city": "City",
+        "preferredLanguage": "Preferred language"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Three ways to do health with CarePlus",
+      "description": "Free forever to build the habit. Add AI when you're ready. Cover the family when it matters.",
+      "yourPlanLabel": "Your plan",
+      "compareEyebrow": "Side-by-side",
+      "compareTitle": "What lives in each plan",
+      "feature": "Feature",
+      "features": {
+        "spark": "Daily Spark quiz with streaks & badges",
+        "journal": "Care Journal — articles by CarePlus doctors",
+        "payg": "Pay-as-you-go bookings",
+        "clinicPricing": "Per-doctor clinic pricing visible upfront",
+        "vault": "Health Vault — your records, sealed",
+        "consults": "Online consults",
+        "forge": "Care Forge — AI fitness coach",
+        "plate": "Care Plate — AI diet tracker",
+        "foresight": "Care Foresight — 90-day risk forecast",
+        "translate": "AI lab-report translator (plain English/Hindi)",
+        "freezes": "Streak freezes",
+        "priorityNight": "Priority night-time visits in 38 min",
+        "members": "Family members covered",
+        "quest": "Constellation Quest — weekly family challenge",
+        "parentCare": "Parent care · dedicated care manager",
+        "qr": "Family Emergency QR card",
+        "vaccines": "Kids vaccination tracker",
+        "moneyBack": "Money back if not satisfied"
+      },
+      "values": {
+        "perVisit": "Per visit",
+        "included": "Included",
+        "paygRange": "₹299–₹999 ea",
+        "unlimited": "Unlimited free",
+        "unlimitedAll": "Unlimited · all members",
+        "preview": "Preview",
+        "full": "Full",
+        "fullFamily": "Full + family-shared",
+        "2pm": "2 / month",
+        "4pmpm": "4 / month per member",
+        "justYou": "Just you",
+        "upTo4": "Up to 4",
+        "dash": "—",
+        "14days": "14 days"
+      }
+    },
+    "spark": {
+      "eyebrow": "Daily Spark",
+      "title": "A 60-second health quiz. Every day.",
+      "chip": "Free forever",
+      "description": "Build a streak. Earn XP and badges. Learn one small thing about your body each day.",
+      "streakEyebrow": "Your streak",
+      "streakHero": "Today's Spark is ready — keep the flame alive 🔥",
+      "streakSubFree": "Longest streak: {{n}} days · Upgrade to Pulse to bank streak freezes — never lose a streak.",
+      "streakSubPaid": "Longest streak: {{n}} days · {{freezes}} streak freezes ready.",
+      "daysStreak": "day streak",
+      "levelTitle": "Level {{level}} · {{name}}",
+      "xpProgress": "{{xp}} / {{next}} XP",
+      "xpFooter": "{{remaining}} XP to next level · {{minutes}} min learnt this week",
+      "badgesEyebrow": "Recent badges",
+      "leaderboardEyebrow": "Weekly leaderboard",
+      "leaderboardTitle": "Friends & family",
+      "familyUnlock": "Family unlock",
+      "leaderboardFooter": "See all family rankings with Constellation",
+      "historyEyebrow": "This week's Sparks",
+      "historyTitle": "Catch up or peek ahead",
+      "catchUp": "Catch up",
+      "next": "Next question",
+      "finish": "Finish",
+      "tryAgain": "Try again",
+      "explainerLibrary": "See explainer library",
+      "quizEyebrowTemplate": "Daily Spark · {{minutes}} min · +{{xp}} XP",
+      "doneEyebrow": "Quiz complete",
+      "doneTitle": "{{score}}/{{total}} right · +{{xp}} XP",
+      "donePerfect": "Perfect score. You just extended your streak — see you tomorrow.",
+      "doneAlmost": "Almost perfect. The explainers stay in your library for revision.",
+      "doneOk": "Good effort. The detailed explainers are in your library — read them and re-try tomorrow.",
+      "answerRight": "Right on",
+      "answerLearn": "Worth knowing"
+    },
+    "journal": {
+      "eyebrow": "Care Journal",
+      "title": "Health, by CarePlus doctors",
+      "chip": "Free for everyone",
+      "description": "Short, practical reads from the doctors who treat CarePlus members. New articles every week.",
+      "search": "Search articles, tags, doctors…",
+      "categories": ["All", "Diabetes", "Heart Health", "Diet & Nutrition", "Mental Health", "Pregnancy & Family"],
+      "minRead": "{{min}} min read",
+      "back": "Back to Journal",
+      "save": "Save",
+      "share": "Share",
+      "moreFrom": "More from {{category}}",
+      "translatorTitle": "Have a lab report on this topic? Let CarePlus translate it.",
+      "translatorBody": "Pulse members get plain-English explanations of every value in their lab reports — what changed, what it means, what to do next.",
+      "translatorPerks": [
+        "Plain-English explainer for every metric",
+        "Compares against your last 90 days",
+        "Tells you what to ask the doctor"
+      ],
+      "translatorCTA": "Try Care Translate — 14 days free",
+      "notFound": "We couldn't find a Journal post with that link.",
+      "notFoundTitle": "That article isn't here"
+    },
+    "forge": {
+      "eyebrow": "Care Forge",
+      "title": "Your AI fitness coach",
+      "chip": "Pulse",
+      "description": "A workout plan that re-shapes itself every week based on your sleep, soreness, and last week's output.",
+      "upgradeTitle": "Build strong, build slow — with Care Forge",
+      "upgradeBody": "An AI coach that watches your sleep, recovery and last week's output, then writes the next week's plan. No more guessing what to do on Tuesday morning.",
+      "upgradePerks": [
+        "Personalised weekly workout plan that adapts each Sunday",
+        "Coach Maya's AI notes on every session",
+        "Tracks personal bests and breaks plateaus",
+        "Built for desk-job bodies — short, smart, sustainable"
+      ],
+      "todayEyebrow": "Today's workout · {{min}} min",
+      "intensity": "Intensity · {{level}}",
+      "coachNoteLabel": "Coach AI note",
+      "startWorkout": "Start workout",
+      "weekPlanTitle": "This week's plan",
+      "weekDoneChip": "3 / 5 done",
+      "weeklyProgressTitle": "Weekly progress",
+      "personalBests": "Personal bests",
+      "programEyebrow": "Program",
+      "adjustProgram": "Adjust my program",
+      "aiNoticeTitle": "What I'm noticing",
+      "aiEyebrow": "Coach AI · this week",
+      "weekDays": { "Mon": "Mon", "Tue": "Tue", "Wed": "Wed", "Thu": "Thu", "Fri": "Fri", "Sat": "Sat", "Sun": "Sun" },
+      "statusLabel": { "done": "Done", "today": "Today", "pending": "Up next", "rest": "Rest" },
+      "caloriesBurned": "{{n}} calories burned this week",
+      "streakChip": "{{n}}-day streak",
+      "weekChip": "Week {{week}} of {{total}}"
+    },
+    "plate": {
+      "eyebrow": "Care Plate",
+      "title": "The Indian plate, tracked by AI",
+      "chip": "Pulse",
+      "description": "Snap a photo or pick from 4,000+ Indian foods. We do the maths, and tell you what to fix tomorrow.",
+      "upgradeTitle": "Track every plate. Without spreadsheets.",
+      "upgradeBody": "Care Plate logs Indian foods accurately and suggests tomorrow's plate based on what you ate today.",
+      "upgradePerks": [
+        "Photo-based meal logging — 4,000+ Indian foods",
+        "Tomorrow's plate drafted automatically",
+        "Macro tracking that doesn't guilt-trip you",
+        "AI nudges, not nagging notifications"
+      ],
+      "todayPlate": "Today's plate",
+      "calsLeft": "{{n}} kcal still to go today — CarePlus suggests a protein-rich dinner.",
+      "snapLog": "Snap & log a meal",
+      "addManual": "Add manually",
+      "macros": "Macros",
+      "proteinDays": "{{n}}/7 protein days",
+      "hydrationLabel": "Hydration · {{glasses}}/{{target}} glasses",
+      "glass": "Glass",
+      "todayMeals": "Today's meals",
+      "addMeal": "Add meal",
+      "aiEyebrow": "Plate AI · this week",
+      "aiTitle": "Tomorrow's plate, drafted",
+      "suggestionsTitle": "Suggestions for tomorrow"
+    },
+    "family": {
+      "eyebrow": "CarePlus Constellation",
+      "title": "One health story for the whole family",
+      "chip": "Family",
+      "description": "Four health stories, one place. With weekly challenges that keep everyone moving.",
+      "membersChip": "4 members",
+      "upgradeTitle": "The whole family, in one place",
+      "upgradeBody": "Constellation covers 4 members with shared challenges, parent care, family Foresight, and an emergency QR card every member carries.",
+      "upgradePerks": [
+        "Per-member health scores in one dashboard",
+        "🏆 Constellation Quest — weekly family challenge with XP",
+        "Parent care priority with a dedicated WhatsApp care manager",
+        "Family Emergency QR — covers all 4 members on one card",
+        "Family-shared Foresight — risks across the household"
+      ],
+      "upgradeCTA": "Switch to Constellation",
+      "questEyebrow": "Constellation Quest · ends {{date}}",
+      "questXP": "+{{xp}} XP for the family if you finish",
+      "foresightEyebrow": "Family Foresight · next 90 days",
+      "foresightChipTpl": "{{pct}}% likely",
+      "foresightWhatHelps": "What helps →",
+      "parentCareEyebrow": "Parent Care",
+      "parentCareTitle": "Your care manager",
+      "parentCareNext": "Next home visit · {{date}}",
+      "parentCareLast": "Last visit summary",
+      "parentCareWhatsApp": "WhatsApp the care manager",
+      "qrEyebrow": "Family Emergency QR",
+      "qrIdLabel": "ID · {{id}}",
+      "qrBody": "Stick this on the fridge, paste in school bags, save in your wallet. Scanning shows blood group, allergies, meds & emergency contacts for all {{n}} members.",
+      "qrDownload": "Download printable card"
+    }
+  },
+  "upgrade": {
+    "unlockWith": "Unlock with {{tier}}",
+    "perMonth": "{{price}}/mo",
+    "tryFree": "Try {{tier}} free for 14 days",
+    "compare": "Compare plans"
+  },
+  "states": {
+    "noSlots": {
+      "title": "No open slots for this day",
+      "helper": "Try a different date or visit type — we open new windows every 30 minutes.",
+      "action": "Pick a different day"
+    }
+  }
+}

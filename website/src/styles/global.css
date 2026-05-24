@@ -1,0 +1,81 @@
+/*
+ * Global stylesheet.
+ *
+ * IMPORTANT: do NOT set `overflow-x: hidden` on `html` or `#root`.
+ * Doing so promotes them to a scrolling container in modern browsers, which
+ * breaks `position: sticky` for descendants (the AppBar would scroll off-screen
+ * on the TopNav and the BookingSummary card on desktop). We use `overflow-x:
+ * clip` on the body instead — it clips overflow without establishing a new
+ * scroll/positioning context, and we keep a `hidden` fallback for browsers
+ * that pre-date `clip` (Safari <16).
+ */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #f5f7f8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  /* Modern browsers — clip preserves sticky positioning */
+  overflow-x: clip;
+  /* Prevent rubber-band sideways drag on iOS */
+  overscroll-behavior-x: none;
+}
+
+/* Fallback for engines without overflow-x: clip support */
+@supports not (overflow-x: clip) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(0, 121, 107, 0.22);
+  color: #00332d;
+}
+
+/* Shimmer keyframe used by the loading skeleton variants */
+@keyframes care-shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+/* Subtle ambient glow used behind hero illustrations */
+@keyframes care-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.9;
+  }
+}
+
+@keyframes care-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+a {
+  color: inherit;
+}
